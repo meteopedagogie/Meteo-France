@@ -1,0 +1,386 @@
+﻿date;station;sens;niveau;periode;valeur;ancien_record;date_ancien_record;battu_ou_egale
+2026-09-30;Nancy;chaud;décadaire;Décadaire (21-fin septembre);30,5;30,0;2026-09-29;battu
+2026-09-29;Nancy;chaud;décadaire;Décadaire (21-fin septembre);30,0;29,8;2026-09-27;battu
+2026-09-27;Nancy;chaud;décadaire;Décadaire (21-fin septembre);29,8;29,7;1949-09-24;battu
+2026-09-27;Strasbourg;chaud;décadaire;Décadaire (21-fin septembre);31,3;30,3;2003-09-22;battu
+2026-09-27;Langres;chaud;décadaire;Décadaire (21-fin septembre);29,6;28,2;2019-09-21;battu
+2026-09-27;Mulhouse;chaud;décadaire;Décadaire (21-fin septembre);30,9;30,7;1987-09-21;battu
+2026-09-27;Saint-Étienne;chaud;décadaire;Décadaire (21-fin septembre);32,5;31,9;2013-09-27;battu
+2026-09-26;Nancy;chaud;décadaire;Décadaire (21-fin septembre);29,7;29,7;1949-09-24;égalé
+2026-09-25;Abbeville;chaud;décadaire;Décadaire (21-fin septembre);29,1;29,0;2003-09-21;battu
+2026-09-25;Chartres;chaud;décadaire;Décadaire (21-fin septembre);30,3;30,1;2011-09-30;battu
+2026-09-25;Alençon;chaud;décadaire;Décadaire (21-fin septembre);30,7;29,2;2003-09-21;battu
+2026-09-25;Orléans;chaud;décadaire;Décadaire (21-fin septembre);30,6;30,3;2011-09-30;battu
+2026-09-25;Le Mans;chaud;décadaire;Décadaire (21-fin septembre);32,1;30,3;2003-09-21;battu
+2026-09-25;Angers;chaud;décadaire;Décadaire (21-fin septembre);33,2;31,1;2003-09-21;battu
+2026-09-25;Châteauroux;chaud;décadaire;Décadaire (21-fin septembre);31,9;30,8;1991-09-21;battu
+2026-09-25;Poitiers;chaud;décadaire;Décadaire (21-fin septembre);32,4;31,0;1991-09-21;battu
+2026-09-25;Ussel;chaud;décadaire;Décadaire (21-fin septembre);31,1;30,2;1970-09-22;battu
+2026-09-25;Carcassonne;chaud;décadaire;Décadaire (21-fin septembre);33,4;33,4;2026-09-24;égalé
+2026-09-24;Nantes;chaud;décadaire;Décadaire (21-fin septembre);31,6;30,6;1985-09-27;battu
+2026-09-24;Cognac;chaud;décadaire;Décadaire (21-fin septembre);32,5;31,7;1991-09-21;battu
+2026-09-24;Bordeaux;chaud;décadaire;Décadaire (21-fin septembre);34,4;32,5;1991-09-21;battu
+2026-09-24;Agen;chaud;décadaire;Décadaire (21-fin septembre);34,5;32,2;1970-09-22;battu
+2026-09-24;Mont-de-Marsan;chaud;décadaire;Décadaire (21-fin septembre);34,8;33,5;1985-09-21;battu
+2026-09-24;Carcassonne;chaud;décadaire;Décadaire (21-fin septembre);33,4;32,6;2023-09-29;battu
+2026-09-24;Tarbes;chaud;décadaire;Décadaire (21-fin septembre);32,8;31,9;1983-09-23;battu
+2026-09-15;Toulouse;chaud;décadaire;Décadaire (11-20 septembre);35,1;35,0;1987-09-13;battu
+2026-09-14;Montpellier;chaud;décadaire;Décadaire (11-20 septembre);36,1;33,1;1978-09-11;battu
+2026-09-14;Carcassonne;chaud;décadaire;Décadaire (11-20 septembre);34,4;33,8;2020-09-16;battu
+2026-09-08;Strasbourg;chaud;mensuel;Mensuel (septembre);35,1;34,2;2026-09-07;battu
+2026-09-08;Mulhouse;chaud;mensuel;Mensuel (septembre);34,6;33,7;1962-09-03;battu
+2026-09-08;Saint-Étienne;chaud;mensuel;Mensuel (septembre);36,4;36,0;1987-09-13;battu
+2026-09-07;Strasbourg;chaud;mensuel;Mensuel (septembre);34,2;33,8;2026-09-04;battu
+2026-09-07;Montélimar;chaud;mensuel;Mensuel (septembre);36,4;36,2;1966-09-09;battu
+2026-09-07;Mâcon;chaud;mensuel;Mensuel (septembre);35,2;35,2;1949-09-05;égalé
+2026-09-07;Lyon;chaud;mensuel;Mensuel (septembre);35,8;35,8;1949-09-05;égalé
+2026-09-06;Agen;chaud;mensuel;Mensuel (septembre);37,4;36,7;2005-09-03;battu
+2026-09-06;Toulouse;chaud;mensuel;Mensuel (septembre);37,9;37,5;2026-09-04;battu
+2026-09-06;Le Puy;chaud;décadaire;Décadaire (1er-10 septembre);35,2;35,2;2026-09-04;égalé
+2026-09-05;Nîmes;chaud;mensuel;Mensuel (septembre);38,2;36,8;2019-09-17;battu
+2026-09-05;Marseille;chaud;mensuel;Mensuel (septembre);36,8;34,3;1949-09-05;battu
+2026-09-05;Le Luc;chaud;mensuel;Mensuel (septembre);38,5;36,7;2016-09-05;battu
+2026-09-05;Perpignan;chaud;mensuel;Mensuel (septembre);39,4;36,9;2026-09-03;battu
+2026-09-04;Strasbourg;chaud;mensuel;Mensuel (septembre);33,8;33,4;1947-09-13;battu
+2026-09-04;Bourg-Saint-Maurice;chaud;mensuel;Mensuel (septembre);34,7;33,1;2009-09-01;battu
+2026-09-04;Toulouse;chaud;mensuel;Mensuel (septembre);37,5;35,3;1966-09-08;battu
+2026-09-04;Carcassonne;chaud;mensuel;Mensuel (septembre);38,0;36,4;1988-09-07;battu
+2026-09-04;Saint-Étienne;chaud;décadaire;Décadaire (1er-10 septembre);35,9;34,9;2023-09-05;battu
+2026-09-04;Le Puy;chaud;décadaire;Décadaire (1er-10 septembre);35,2;33,8;2023-09-10;battu
+2026-09-04;Bordeaux;chaud;décadaire;Décadaire (1er-10 septembre);36,4;36,2;1949-09-04;battu
+2026-09-04;Mont-de-Marsan;chaud;décadaire;Décadaire (1er-10 septembre);38,0;36,7;1962-09-02;battu
+2026-09-04;Tarbes;chaud;décadaire;Décadaire (1er-10 septembre);35,6;35,1;1970-09-07;battu
+2026-09-04;Dijon;chaud;mensuel;Mensuel (septembre);34,0;34,0;2023-09-09;égalé
+2026-09-04;Nîmes;chaud;décadaire;Décadaire (1er-10 septembre);36,4;36,4;2026-09-03;égalé
+2026-09-03;Perpignan;chaud;mensuel;Mensuel (septembre);36,9;36,6;1983-09-25;battu
+2026-09-03;Nîmes;chaud;décadaire;Décadaire (1er-10 septembre);36,4;36,2;2016-09-03;battu
+2026-08-14;Lille;chaud;mensuel;Mensuel (août);38,5;37,1;2020-08-08;battu
+2026-08-14;Saint-Quentin;chaud;mensuel;Mensuel (août);38,0;37,9;2003-08-12;battu
+2026-08-14;Chartres;chaud;mensuel;Mensuel (août);40,0;39,6;2003-08-06;battu
+2026-08-14;Besançon;chaud;mensuel;Mensuel (août);38,4;38,3;2003-08-12;battu
+2026-08-14;Poitiers;chaud;mensuel;Mensuel (août);39,9;39,7;2026-08-13;battu
+2026-08-14;Beauvais;chaud;décadaire;Décadaire (11-20 août);38,8;38,5;2003-08-12;battu
+2026-08-14;Orléans;chaud;décadaire;Décadaire (11-20 août);39,6;39,1;2003-08-11;battu
+2026-08-13;Alençon;chaud;mensuel;Mensuel (août);38,8;38,5;2003-08-10;battu
+2026-08-13;Rennes;chaud;mensuel;Mensuel (août);40,2;39,5;2003-08-05;battu
+2026-08-13;Angers;chaud;mensuel;Mensuel (août);40,0;38,7;2020-08-07;battu
+2026-08-13;Nantes;chaud;mensuel;Mensuel (août);40,4;39,6;2020-08-07;battu
+2026-08-13;Poitiers;chaud;mensuel;Mensuel (août);39,7;39,6;2003-08-06;battu
+2026-08-13;Lille;chaud;décadaire;Décadaire (11-20 août);36,4;36,3;2003-08-12;battu
+2026-08-13;Abbeville;chaud;décadaire;Décadaire (11-20 août);37,3;36,5;2003-08-11;battu
+2026-08-13;Caen;chaud;décadaire;Décadaire (11-20 août);37,3;35,3;2003-08-11;battu
+2026-08-13;Le Mans;chaud;décadaire;Décadaire (11-20 août);39,9;38,0;2026-08-12;battu
+2026-08-12;Rennes;chaud;décadaire;Décadaire (11-20 août);38,4;36,3;2022-08-13;battu
+2026-08-12;Le Mans;chaud;décadaire;Décadaire (11-20 août);38,0;37,8;2003-08-11;battu
+2026-08-12;Angers;chaud;décadaire;Décadaire (11-20 août);38,2;36,7;2022-08-13;battu
+2026-08-12;Nantes;chaud;décadaire;Décadaire (11-20 août);39,5;37,7;2022-08-13;battu
+2026-08-05;Montpellier;chaud;décadaire;Décadaire (1er-10 août);39,0;37,8;2024-08-01;battu
+2026-07-30;Mulhouse;chaud;mensuel;Mensuel (juillet);40,2;38,8;1983-07-31;battu
+2026-07-29;Tarbes;chaud;absolu;Absolu;40,2;39,9;2023-08-24;battu
+2026-07-29;Cognac;chaud;mensuel;Mensuel (juillet);40,7;40,6;2026-07-12;battu
+2026-07-29;Gourdon;chaud;mensuel;Mensuel (juillet);40,9;40,7;1998-07-19;battu
+2026-07-29;Agen;chaud;mensuel;Mensuel (juillet);40,7;40,6;1949-07-12;battu
+2026-07-17;Montpellier;chaud;décadaire;Décadaire (11-20 juillet);37,6;37,6;2023-07-19;égalé
+2026-07-14;Lyon;chaud;décadaire;Décadaire (11-20 juillet);38,7;38,7;2022-07-19;égalé
+2026-07-12;Cognac;chaud;mensuel;Mensuel (juillet);40,6;40,3;2019-07-23;battu
+2026-07-12;Nevers;chaud;décadaire;Décadaire (11-20 juillet);38,4;37,4;1964-07-17;battu
+2026-07-10;Brest;chaud;décadaire;Décadaire (1er-10 juillet);34,1;32,7;2026-07-06;battu
+2026-07-10;Ussel;chaud;décadaire;Décadaire (1er-10 juillet);37,3;37,2;1952-07-01;battu
+2026-07-10;Gourdon;chaud;décadaire;Décadaire (1er-10 juillet);39,1;38,9;2026-07-07;battu
+2026-07-10;Rennes;chaud;décadaire;Décadaire (1er-10 juillet);36,7;36,7;2026-07-06;égalé
+2026-07-09;Perpignan;chaud;mensuel;Mensuel (juillet);40,9;40,8;2026-07-08;battu
+2026-07-08;Marseille;chaud;absolu;Absolu;40,5;39,7;1983-07-26;battu
+2026-07-08;Nîmes;chaud;mensuel;Mensuel (juillet);41,5;41,3;2025-07-01;battu
+2026-07-08;Montpellier;chaud;mensuel;Mensuel (juillet);40,8;38,7;2026-07-06;battu
+2026-07-08;Perpignan;chaud;mensuel;Mensuel (juillet);40,8;40,5;1982-07-07;battu
+2026-07-07;Carcassonne;chaud;mensuel;Mensuel (juillet);40,5;40,2;1982-07-06;battu
+2026-07-07;Angers;chaud;décadaire;Décadaire (1er-10 juillet);39,0;37,8;1952-07-01;battu
+2026-07-07;Nantes;chaud;décadaire;Décadaire (1er-10 juillet);39,3;38,0;2026-07-06;battu
+2026-07-07;Poitiers;chaud;décadaire;Décadaire (1er-10 juillet);39,2;37,6;2025-07-01;battu
+2026-07-07;Cognac;chaud;décadaire;Décadaire (1er-10 juillet);40,0;38,6;1982-07-08;battu
+2026-07-07;Bordeaux;chaud;décadaire;Décadaire (1er-10 juillet);40,8;38,8;2026-07-06;battu
+2026-07-07;Gourdon;chaud;décadaire;Décadaire (1er-10 juillet);38,9;38,7;2025-07-01;battu
+2026-07-07;Agen;chaud;décadaire;Décadaire (1er-10 juillet);39,0;38,8;1982-07-08;battu
+2026-07-06;Montpellier;chaud;mensuel;Mensuel (juillet);38,7;37,9;2026-07-05;battu
+2026-07-06;Brest;chaud;décadaire;Décadaire (1er-10 juillet);32,7;31,5;1983-07-10;battu
+2026-07-06;Rennes;chaud;décadaire;Décadaire (1er-10 juillet);36,7;36,3;1952-07-01;battu
+2026-07-06;Nantes;chaud;décadaire;Décadaire (1er-10 juillet);38,0;36,2;1982-07-08;battu
+2026-07-06;Bordeaux;chaud;décadaire;Décadaire (1er-10 juillet);38,8;38,2;1982-07-08;battu
+2026-07-05;Montpellier;chaud;mensuel;Mensuel (juillet);37,9;37,6;2023-07-19;battu
+2026-06-27;Nancy;chaud;absolu;Absolu;40,4;40,1;2019-07-24;battu
+2026-06-27;Strasbourg;chaud;absolu;Absolu;40,4;40,0;2026-06-26;battu
+2026-06-27;Langres;chaud;absolu;Absolu;39,4;38,8;2019-07-25;battu
+2026-06-27;Mulhouse;chaud;absolu;Absolu;40,3;39,6;2026-06-26;battu
+2026-06-27;Besançon;chaud;absolu;Absolu;39,1;39,0;2019-07-25;battu
+2026-06-27;Dijon;chaud;mensuel;Mensuel (juin);39,1;38,4;2026-06-23;battu
+2026-06-27;Mâcon;chaud;mensuel;Mensuel (juin);38,9;38,3;2026-06-26;battu
+2026-06-27;Saint-Étienne;chaud;mensuel;Mensuel (juin);38,5;38,2;2026-06-26;battu
+2026-06-26;Strasbourg;chaud;absolu;Absolu;40,0;38,9;2019-07-25;battu
+2026-06-26;Mulhouse;chaud;absolu;Absolu;39,6;39,1;2003-08-13;battu
+2026-06-26;Reims;chaud;mensuel;Mensuel (juin);38,9;38,3;1947-06-28;battu
+2026-06-26;Nancy;chaud;mensuel;Mensuel (juin);39,9;38,1;2026-06-25;battu
+2026-06-26;Langres;chaud;mensuel;Mensuel (juin);38,5;36,4;2026-06-25;battu
+2026-06-26;Mâcon;chaud;mensuel;Mensuel (juin);38,3;38,1;2026-06-23;battu
+2026-06-26;Lyon;chaud;mensuel;Mensuel (juin);39,0;38,9;2026-06-23;battu
+2026-06-26;Saint-Étienne;chaud;mensuel;Mensuel (juin);38,2;38,0;2019-06-27;battu
+2026-06-26;Dijon;chaud;mensuel;Mensuel (juin);38,4;38,4;2026-06-23;égalé
+2026-06-26;Besançon;chaud;mensuel;Mensuel (juin);38,0;38,0;2026-06-25;égalé
+2026-06-25;Abbeville;chaud;mensuel;Mensuel (juin);36,4;35,2;2022-06-18;battu
+2026-06-25;Dieppe;chaud;mensuel;Mensuel (juin);36,1;35,8;2026-06-23;battu
+2026-06-25;Beauvais;chaud;mensuel;Mensuel (juin);38,9;38,5;2026-06-24;battu
+2026-06-25;Nancy;chaud;mensuel;Mensuel (juin);38,1;37,3;2026-06-22;battu
+2026-06-25;Romilly-sur-Seine;chaud;mensuel;Mensuel (juin);40,3;39,6;2026-06-24;battu
+2026-06-25;Brest;chaud;mensuel;Mensuel (juin);39,2;38,8;2026-06-24;battu
+2026-06-25;Langres;chaud;mensuel;Mensuel (juin);36,4;36,1;2026-06-22;battu
+2026-06-25;Mulhouse;chaud;mensuel;Mensuel (juin);38,4;38,0;2026-06-22;battu
+2026-06-25;Besançon;chaud;mensuel;Mensuel (juin);38,0;37,1;2026-06-24;battu
+2026-06-24;Le Mans;chaud;absolu;Absolu;41,8;41,4;2026-06-23;battu
+2026-06-24;Nantes;chaud;absolu;Absolu;42,2;42,1;2026-06-23;battu
+2026-06-24;Lille;chaud;mensuel;Mensuel (juin);37,0;34,8;1947-06-28;battu
+2026-06-24;Saint-Quentin;chaud;mensuel;Mensuel (juin);37,3;36,6;1947-06-28;battu
+2026-06-24;Beauvais;chaud;mensuel;Mensuel (juin);38,5;36,9;2011-06-27;battu
+2026-06-24;Paris;chaud;mensuel;Mensuel (juin);40,6;38,4;2026-06-22;battu
+2026-06-24;Romilly-sur-Seine;chaud;mensuel;Mensuel (juin);39,6;38,0;1947-06-28;battu
+2026-06-24;Chartres;chaud;mensuel;Mensuel (juin);40,5;38,6;2026-06-23;battu
+2026-06-24;Brest;chaud;mensuel;Mensuel (juin);38,8;35,3;2026-06-23;battu
+2026-06-24;Orléans;chaud;mensuel;Mensuel (juin);40,8;38,7;2026-06-23;battu
+2026-06-24;Besançon;chaud;mensuel;Mensuel (juin);37,1;36,8;2026-06-21;battu
+2026-06-24;Nevers;chaud;mensuel;Mensuel (juin);39,4;39,2;2026-06-22;battu
+2026-06-23;Caen;chaud;absolu;Absolu;40,8;40,1;2022-07-18;battu
+2026-06-23;Alençon;chaud;absolu;Absolu;40,3;39,8;2019-07-25;battu
+2026-06-23;Rennes;chaud;absolu;Absolu;41,5;40,6;2026-06-22;battu
+2026-06-23;Le Mans;chaud;absolu;Absolu;41,4;41,1;2019-07-25;battu
+2026-06-23;Angers;chaud;absolu;Absolu;42,4;41,0;2026-06-22;battu
+2026-06-23;Nantes;chaud;absolu;Absolu;42,1;42,0;2022-07-18;battu
+2026-06-23;Cognac;chaud;absolu;Absolu;42,7;41,4;2025-08-11;battu
+2026-06-23;Bordeaux;chaud;absolu;Absolu;42,5;41,9;2026-06-22;battu
+2026-06-23;Dieppe;chaud;mensuel;Mensuel (juin);35,8;35,4;2019-06-29;battu
+2026-06-23;Chartres;chaud;mensuel;Mensuel (juin);38,6;38,3;2026-06-22;battu
+2026-06-23;Brest;chaud;mensuel;Mensuel (juin);35,3;34,3;2019-06-27;battu
+2026-06-23;Orléans;chaud;mensuel;Mensuel (juin);38,7;38,4;2026-06-22;battu
+2026-06-23;Dijon;chaud;mensuel;Mensuel (juin);38,4;38,2;2026-06-21;battu
+2026-06-23;Mâcon;chaud;mensuel;Mensuel (juin);38,1;37,8;2026-06-22;battu
+2026-06-23;Lyon;chaud;mensuel;Mensuel (juin);38,9;38,7;2026-06-22;battu
+2026-06-23;Agen;chaud;mensuel;Mensuel (juin);41,3;39,9;2026-06-22;battu
+2026-06-23;Mont-de-Marsan;chaud;mensuel;Mensuel (juin);42,0;41,9;2026-06-22;battu
+2026-06-23;Toulouse;chaud;mensuel;Mensuel (juin);40,3;40,2;2019-06-27;battu
+2026-06-23;Tarbes;chaud;mensuel;Mensuel (juin);39,7;39,2;2022-06-18;battu
+2026-06-23;Carcassonne;chaud;décadaire;Décadaire (21-fin juin);40,4;39,9;2025-06-30;battu
+2026-06-22;Rennes;chaud;absolu;Absolu;40,6;40,5;2022-07-18;battu
+2026-06-22;Angers;chaud;absolu;Absolu;41,0;40,7;2019-07-23;battu
+2026-06-22;Poitiers;chaud;absolu;Absolu;41,8;40,8;1947-07-27;battu
+2026-06-22;Bordeaux;chaud;absolu;Absolu;41,9;41,6;2025-08-11;battu
+2026-06-22;Paris;chaud;mensuel;Mensuel (juin);38,4;37,6;1947-06-26;battu
+2026-06-22;Nancy;chaud;mensuel;Mensuel (juin);37,3;37,2;2019-06-26;battu
+2026-06-22;Chartres;chaud;mensuel;Mensuel (juin);38,3;37,3;2026-06-21;battu
+2026-06-22;Alençon;chaud;mensuel;Mensuel (juin);38,8;37,0;2022-06-18;battu
+2026-06-22;Orléans;chaud;mensuel;Mensuel (juin);38,4;37,9;2022-06-18;battu
+2026-06-22;Le Mans;chaud;mensuel;Mensuel (juin);40,6;39,7;2019-06-29;battu
+2026-06-22;Langres;chaud;mensuel;Mensuel (juin);36,1;35,7;2026-06-19;battu
+2026-06-22;Mulhouse;chaud;mensuel;Mensuel (juin);38,0;37,5;2026-06-21;battu
+2026-06-22;Nantes;chaud;mensuel;Mensuel (juin);41,7;39,1;2022-06-18;battu
+2026-06-22;Nevers;chaud;mensuel;Mensuel (juin);39,2;39,0;2019-06-27;battu
+2026-06-22;Châteauroux;chaud;mensuel;Mensuel (juin);41,1;39,6;2019-06-29;battu
+2026-06-22;Mâcon;chaud;mensuel;Mensuel (juin);37,8;37,4;2022-06-18;battu
+2026-06-22;Lyon;chaud;mensuel;Mensuel (juin);38,7;38,4;2003-06-22;battu
+2026-06-22;Cognac;chaud;mensuel;Mensuel (juin);41,2;40,5;2026-06-21;battu
+2026-06-22;Gourdon;chaud;mensuel;Mensuel (juin);41,5;40,7;2003-06-22;battu
+2026-06-22;Agen;chaud;mensuel;Mensuel (juin);39,9;39,3;2022-06-18;battu
+2026-06-22;Mont-de-Marsan;chaud;mensuel;Mensuel (juin);41,9;41,0;2022-06-18;battu
+2026-06-22;Dijon;chaud;mensuel;Mensuel (juin);38,2;38,2;2026-06-21;égalé
+2026-06-21;Chartres;chaud;mensuel;Mensuel (juin);37,3;37,2;2022-06-18;battu
+2026-06-21;Mulhouse;chaud;mensuel;Mensuel (juin);37,5;37,0;1947-06-27;battu
+2026-06-21;Dijon;chaud;mensuel;Mensuel (juin);38,2;37,3;2019-06-27;battu
+2026-06-21;Besançon;chaud;mensuel;Mensuel (juin);36,8;36,6;2022-06-18;battu
+2026-06-21;Poitiers;chaud;mensuel;Mensuel (juin);39,3;39,0;2022-06-18;battu
+2026-06-21;Cognac;chaud;mensuel;Mensuel (juin);40,5;40,0;2022-06-18;battu
+2026-06-21;Orléans;chaud;décadaire;Décadaire (21-fin juin);37,3;36,9;2011-06-27;battu
+2026-06-21;Nantes;chaud;décadaire;Décadaire (21-fin juin);38,7;38,6;2019-06-27;battu
+2026-06-21;Mâcon;chaud;décadaire;Décadaire (21-fin juin);37,4;37,2;2003-06-22;battu
+2026-06-21;Bordeaux;chaud;décadaire;Décadaire (21-fin juin);39,7;39,2;2011-06-26;battu
+2026-06-21;Tarbes;chaud;décadaire;Décadaire (21-fin juin);38,9;37,9;2003-06-22;battu
+2026-06-20;Dijon;chaud;décadaire;Décadaire (11-20 juin);36,5;36,1;2026-06-18;battu
+2026-06-20;Le Luc;chaud;décadaire;Décadaire (11-20 juin);37,9;37,7;2003-06-13;battu
+2026-06-20;Bastia;chaud;décadaire;Décadaire (11-20 juin);34,2;33,4;2025-06-16;battu
+2026-06-19;Langres;chaud;mensuel;Mensuel (juin);35,7;35,3;2022-06-19;battu
+2026-06-19;Lille;chaud;décadaire;Décadaire (11-20 juin);34,7;34,0;2022-06-18;battu
+2026-06-19;Reims;chaud;décadaire;Décadaire (11-20 juin);34,9;34,8;2026-06-18;battu
+2026-06-19;Beauvais;chaud;décadaire;Décadaire (11-20 juin);35,9;35,9;2022-06-18;égalé
+2026-06-18;Reims;chaud;décadaire;Décadaire (11-20 juin);34,8;34,1;2022-06-18;battu
+2026-06-18;Paris;chaud;décadaire;Décadaire (11-20 juin);36,9;36,7;2022-06-18;battu
+2026-06-18;Dijon;chaud;décadaire;Décadaire (11-20 juin);36,1;35,9;2022-06-18;battu
+2026-06-18;Nevers;chaud;décadaire;Décadaire (11-20 juin);36,8;35,8;2022-06-18;battu
+2026-06-10;Nice;chaud;décadaire;Décadaire (1er-10 juin);31,5;31,2;1952-06-07;battu
+2026-05-30;Saint-Quentin;chaud;mensuel;Mensuel (mai);31,9;31,2;2017-05-28;battu
+2026-05-30;Beauvais;chaud;mensuel;Mensuel (mai);32,4;32,0;2026-05-28;battu
+2026-05-30;Paris;chaud;mensuel;Mensuel (mai);34,3;33,6;2026-05-26;battu
+2026-05-30;Chartres;chaud;mensuel;Mensuel (mai);33,0;32,2;2026-05-29;battu
+2026-05-29;Chartres;chaud;mensuel;Mensuel (mai);32,2;31,8;2026-05-28;battu
+2026-05-28;Dieppe;chaud;mensuel;Mensuel (mai);32,8;31,9;2005-05-27;battu
+2026-05-28;Beauvais;chaud;mensuel;Mensuel (mai);32,0;31,2;1953-05-25;battu
+2026-05-28;Caen;chaud;mensuel;Mensuel (mai);33,0;32,8;2026-05-26;battu
+2026-05-28;Chartres;chaud;mensuel;Mensuel (mai);31,8;31,6;2026-05-26;battu
+2026-05-28;Cognac;chaud;mensuel;Mensuel (mai);36,1;35,3;2026-05-27;battu
+2026-05-28;Bordeaux;chaud;mensuel;Mensuel (mai);36,6;36,4;2026-05-27;battu
+2026-05-28;Agen;chaud;mensuel;Mensuel (mai);35,5;35,2;2026-05-27;battu
+2026-05-28;Mont-de-Marsan;chaud;mensuel;Mensuel (mai);35,7;35,3;1945-05-12;battu
+2026-05-28;Nîmes;chaud;mensuel;Mensuel (mai);35,3;35,2;2026-05-27;battu
+2026-05-28;Perpignan;chaud;mensuel;Mensuel (mai);37,4;34,4;2001-05-29;battu
+2026-05-28;Rennes;chaud;mensuel;Mensuel (mai);33,5;33,5;2026-05-26;égalé
+2026-05-28;Toulouse;chaud;mensuel;Mensuel (mai);34,5;34,5;2025-05-30;égalé
+2026-05-28;Montpellier;chaud;mensuel;Mensuel (mai);35,1;35,1;2006-05-28;égalé
+2026-05-27;Angers;chaud;mensuel;Mensuel (mai);34,7;34,3;2026-05-26;battu
+2026-05-27;Poitiers;chaud;mensuel;Mensuel (mai);35,2;35,1;2026-05-26;battu
+2026-05-27;Cognac;chaud;mensuel;Mensuel (mai);35,3;35,0;2026-05-25;battu
+2026-05-27;Bordeaux;chaud;mensuel;Mensuel (mai);36,4;34,8;2025-05-30;battu
+2026-05-27;Agen;chaud;mensuel;Mensuel (mai);35,2;34,7;2025-05-30;battu
+2026-05-27;Nîmes;chaud;mensuel;Mensuel (mai);35,2;34,7;2001-05-31;battu
+2026-05-27;Le Luc;chaud;mensuel;Mensuel (mai);36,1;35,8;2006-05-28;battu
+2026-05-27;Carcassonne;chaud;mensuel;Mensuel (mai);36,4;35,2;2001-05-30;battu
+2026-05-27;Clermont-Ferrand;chaud;décadaire;Décadaire (21-fin mai);32,7;32,5;2026-05-26;battu
+2026-05-27;Rennes;chaud;mensuel;Mensuel (mai);33,5;33,5;2026-05-26;égalé
+2026-05-26;Caen;chaud;mensuel;Mensuel (mai);32,8;32,0;2026-05-25;battu
+2026-05-26;Paris;chaud;mensuel;Mensuel (mai);33,6;33,2;2026-05-25;battu
+2026-05-26;Romilly-sur-Seine;chaud;mensuel;Mensuel (mai);33,3;32,9;2017-05-28;battu
+2026-05-26;Chartres;chaud;mensuel;Mensuel (mai);31,6;31,5;2026-05-25;battu
+2026-05-26;Brest;chaud;mensuel;Mensuel (mai);33,5;33,0;2026-05-25;battu
+2026-05-26;Alençon;chaud;mensuel;Mensuel (mai);32,8;31,7;2026-05-25;battu
+2026-05-26;Rennes;chaud;mensuel;Mensuel (mai);33,5;32,6;2026-05-25;battu
+2026-05-26;Le Mans;chaud;mensuel;Mensuel (mai);34,4;33,3;2026-05-25;battu
+2026-05-26;Mulhouse;chaud;mensuel;Mensuel (mai);33,8;33,0;2022-05-20;battu
+2026-05-26;Angers;chaud;mensuel;Mensuel (mai);34,3;34,1;2026-05-25;battu
+2026-05-26;Besançon;chaud;mensuel;Mensuel (mai);32,3;31,7;2009-05-24;battu
+2026-05-26;Nevers;chaud;mensuel;Mensuel (mai);33,3;33,1;2026-05-25;battu
+2026-05-26;Châteauroux;chaud;mensuel;Mensuel (mai);34,2;33,0;2026-05-25;battu
+2026-05-26;Poitiers;chaud;mensuel;Mensuel (mai);35,1;34,3;2026-05-25;battu
+2026-05-26;Gourdon;chaud;mensuel;Mensuel (mai);34,4;33,6;2026-05-25;battu
+2026-05-26;Dijon;chaud;décadaire;Décadaire (21-fin mai);32,9;32,5;2026-05-25;battu
+2026-05-26;Clermont-Ferrand;chaud;décadaire;Décadaire (21-fin mai);32,5;32,2;2025-05-31;battu
+2026-05-25;Caen;chaud;mensuel;Mensuel (mai);32,0;30,4;1953-05-25;battu
+2026-05-25;Paris;chaud;mensuel;Mensuel (mai);33,2;32,7;2005-05-27;battu
+2026-05-25;Chartres;chaud;mensuel;Mensuel (mai);31,5;31,4;1945-05-16;battu
+2026-05-25;Brest;chaud;mensuel;Mensuel (mai);33,0;29,8;2026-05-24;battu
+2026-05-25;Alençon;chaud;mensuel;Mensuel (mai);31,7;31,0;1953-05-25;battu
+2026-05-25;Rennes;chaud;mensuel;Mensuel (mai);32,6;31,1;2026-05-23;battu
+2026-05-25;Le Mans;chaud;mensuel;Mensuel (mai);33,3;32,6;2025-05-30;battu
+2026-05-25;Angers;chaud;mensuel;Mensuel (mai);34,1;32,8;1947-05-29;battu
+2026-05-25;Nantes;chaud;mensuel;Mensuel (mai);35,7;32,8;2017-05-26;battu
+2026-05-25;Nevers;chaud;mensuel;Mensuel (mai);33,1;32,0;2025-05-30;battu
+2026-05-25;Châteauroux;chaud;mensuel;Mensuel (mai);33,0;32,6;2005-05-27;battu
+2026-05-25;Poitiers;chaud;mensuel;Mensuel (mai);34,3;32,9;2025-05-30;battu
+2026-05-25;Cognac;chaud;mensuel;Mensuel (mai);35,0;34,0;1947-05-29;battu
+2026-05-25;Gourdon;chaud;mensuel;Mensuel (mai);33,6;33,1;2022-05-22;battu
+2026-05-25;Dijon;chaud;décadaire;Décadaire (21-fin mai);32,5;31,9;2026-05-24;battu
+2026-05-25;Clermont-Ferrand;chaud;décadaire;Décadaire (21-fin mai);32,2;32,2;2025-05-31;égalé
+2026-05-24;Brest;chaud;mensuel;Mensuel (mai);29,8;29,5;2017-05-26;battu
+2026-05-24;Chartres;chaud;décadaire;Décadaire (21-fin mai);30,9;30,8;2005-05-27;battu
+2026-05-24;Dijon;chaud;décadaire;Décadaire (21-fin mai);31,9;31,4;2025-05-31;battu
+2026-05-24;Nevers;chaud;mensuel;Mensuel (mai);32,0;32,0;2025-05-30;égalé
+2026-05-23;Rennes;chaud;mensuel;Mensuel (mai);31,1;30,8;1947-05-29;battu
+2026-04-09;Lille;chaud;décadaire;Décadaire (1er-10 avril);25,3;24,9;2020-04-08;battu
+2026-04-09;Chartres;chaud;décadaire;Décadaire (1er-10 avril);26,5;25,9;2026-04-08;battu
+2026-04-09;Cognac;chaud;décadaire;Décadaire (1er-10 avril);29,0;28,3;2026-04-07;battu
+2026-04-09;Reims;chaud;décadaire;Décadaire (1er-10 avril);25,5;25,5;2024-04-06;égalé
+2026-04-08;Caen;chaud;mensuel;Mensuel (avril);27,0;26,6;2018-04-21;battu
+2026-04-08;Chartres;chaud;décadaire;Décadaire (1er-10 avril);25,9;25,2;2020-04-09;battu
+2026-04-08;Alençon;chaud;décadaire;Décadaire (1er-10 avril);27,0;25,9;2017-04-09;battu
+2026-04-08;Rennes;chaud;décadaire;Décadaire (1er-10 avril);28,0;26,6;2017-04-09;battu
+2026-04-08;Le Mans;chaud;décadaire;Décadaire (1er-10 avril);28,8;28,3;2017-04-09;battu
+2026-04-08;Nantes;chaud;décadaire;Décadaire (1er-10 avril);28,1;26,3;2017-04-09;battu
+2026-04-07;Orléans;chaud;décadaire;Décadaire (1er-10 avril);26,1;25,9;2020-04-10;battu
+2026-04-07;Nevers;chaud;décadaire;Décadaire (1er-10 avril);27,0;26,9;2024-04-06;battu
+2026-04-07;Poitiers;chaud;décadaire;Décadaire (1er-10 avril);28,2;26,2;2011-04-07;battu
+2026-04-07;Clermont-Ferrand;chaud;décadaire;Décadaire (1er-10 avril);28,7;27,0;2017-04-09;battu
+2026-04-07;Cognac;chaud;décadaire;Décadaire (1er-10 avril);28,3;28,2;2026-04-06;battu
+2026-04-06;Cognac;chaud;décadaire;Décadaire (1er-10 avril);28,2;28,1;2011-04-07;battu
+2026-04-05;Saint-Étienne;chaud;décadaire;Décadaire (1er-10 avril);27,4;26,7;2014-04-07;battu
+2026-02-27;Strasbourg;chaud;mensuel;Mensuel (février);21,2;21,1;1990-02-24;battu
+2026-02-27;Mulhouse;chaud;mensuel;Mensuel (février);21,8;21,7;1990-02-24;battu
+2026-02-25;Dieppe;chaud;mensuel;Mensuel (février);20,0;19,4;1990-02-20;battu
+2026-02-25;Orléans;chaud;mensuel;Mensuel (février);22,4;21,9;2019-02-27;battu
+2026-02-25;Le Mans;chaud;mensuel;Mensuel (février);22,3;21,8;2019-02-27;battu
+2026-02-25;Angers;chaud;mensuel;Mensuel (février);21,9;21,2;1958-02-15;battu
+2026-02-25;Châteauroux;chaud;mensuel;Mensuel (février);24,0;24,0;2019-02-27;égalé
+2026-01-13;Besançon;chaud;décadaire;Décadaire (11-20 janvier);15,7;15,7;1975-01-15;égalé
+2025-11-14;Dieppe;chaud;décadaire;Décadaire (11-20 novembre);19,2;18,1;2009-11-13;battu
+2025-11-14;Caen;chaud;décadaire;Décadaire (11-20 novembre);19,8;18,7;2022-11-13;battu
+2025-11-14;Paris;chaud;décadaire;Décadaire (11-20 novembre);19,6;19,0;1995-11-11;battu
+2025-11-14;Chartres;chaud;décadaire;Décadaire (11-20 novembre);19,1;18,0;1984-11-12;battu
+2025-11-14;Alençon;chaud;décadaire;Décadaire (11-20 novembre);19,1;18,1;2022-11-12;battu
+2025-11-14;Rennes;chaud;décadaire;Décadaire (11-20 novembre);19,8;19,2;1989-11-13;battu
+2025-11-14;Le Mans;chaud;décadaire;Décadaire (11-20 novembre);21,8;20,5;2025-11-13;battu
+2025-11-14;Angers;chaud;décadaire;Décadaire (11-20 novembre);20,7;20,7;2025-11-13;égalé
+2025-11-13;Romilly-sur-Seine;chaud;décadaire;Décadaire (11-20 novembre);21,4;20,0;1995-11-11;battu
+2025-11-13;Le Mans;chaud;décadaire;Décadaire (11-20 novembre);20,5;19,9;2022-11-12;battu
+2025-11-13;Angers;chaud;décadaire;Décadaire (11-20 novembre);20,7;19,8;1995-11-11;battu
+2025-11-13;Nevers;chaud;décadaire;Décadaire (11-20 novembre);21,0;21,0;2025-11-12;égalé
+2025-11-12;Nevers;chaud;décadaire;Décadaire (11-20 novembre);21,0;20,8;1995-11-11;battu
+2025-11-12;Tarbes;chaud;décadaire;Décadaire (11-20 novembre);25,8;25,2;2023-11-13;battu
+2025-08-16;Montpellier;chaud;mensuel;Mensuel (août);40,3;37,8;2024-08-01;battu
+2025-08-16;Perpignan;chaud;mensuel;Mensuel (août);40,7;39,9;2023-08-23;battu
+2025-08-16;Marseille;chaud;décadaire;Décadaire (11-20 août);38,9;37,9;2021-08-13;battu
+2025-08-15;Nice;chaud;décadaire;Décadaire (11-20 août);35,7;35,3;2024-08-12;battu
+2025-08-13;Nevers;chaud;absolu;Absolu;39,8;39,4;2019-07-24;battu
+2025-08-13;Bourg-Saint-Maurice;chaud;mensuel;Mensuel (août);38,2;37,5;2023-08-23;battu
+2025-08-12;Langres;chaud;mensuel;Mensuel (août);38,1;37,6;2003-08-12;battu
+2025-08-12;Ussel;chaud;décadaire;Décadaire (11-20 août);38,3;38,2;2003-08-12;battu
+2025-08-12;Saint-Étienne;chaud;décadaire;Décadaire (11-20 août);39,5;39,3;2003-08-13;battu
+2025-08-12;Tarbes;chaud;décadaire;Décadaire (11-20 août);39,9;39,6;2025-08-11;battu
+2025-08-12;Dijon;chaud;mensuel;Mensuel (août);39,3;39,3;2003-08-12;égalé
+2025-08-12;Carcassonne;chaud;décadaire;Décadaire (11-20 août);42,4;42,4;2025-08-11;égalé
+2025-08-11;Cognac;chaud;absolu;Absolu;41,4;40,3;2019-07-23;battu
+2025-08-11;Bordeaux;chaud;absolu;Absolu;41,6;41,2;2019-07-23;battu
+2025-08-11;Agen;chaud;décadaire;Décadaire (11-20 août);41,9;39,9;2011-08-20;battu
+2025-08-11;Mont-de-Marsan;chaud;décadaire;Décadaire (11-20 août);41,5;40,8;2003-08-13;battu
+2025-08-11;Toulouse;chaud;décadaire;Décadaire (11-20 août);41,5;40,3;2003-08-12;battu
+2025-08-11;Carcassonne;chaud;décadaire;Décadaire (11-20 août);42,4;41,9;2003-08-13;battu
+2025-08-11;Tarbes;chaud;décadaire;Décadaire (11-20 août);39,6;39,0;2003-08-13;battu
+2025-08-10;Nîmes;chaud;décadaire;Décadaire (1er-10 août);41,8;41,6;2017-08-04;battu
+2025-08-10;Perpignan;chaud;décadaire;Décadaire (1er-10 août);39,3;38,5;2018-08-04;battu
+2025-08-10;Embrun;chaud;décadaire;Décadaire (1er-10 août);36,0;36,0;2025-08-09;égalé
+2025-08-09;Embrun;chaud;décadaire;Décadaire (1er-10 août);36,0;35,7;2003-08-05;battu
+2025-07-02;Reims;chaud;décadaire;Décadaire (1er-10 juillet);38,5;37,7;1952-07-01;battu
+2025-07-02;Romilly-sur-Seine;chaud;décadaire;Décadaire (1er-10 juillet);39,1;38,1;2025-07-01;battu
+2025-07-02;Langres;chaud;décadaire;Décadaire (1er-10 juillet);36,9;36,1;2025-07-01;battu
+2025-07-02;Mulhouse;chaud;décadaire;Décadaire (1er-10 juillet);37,4;37,0;1952-07-02;battu
+2025-07-02;Besançon;chaud;décadaire;Décadaire (1er-10 juillet);36,6;36,4;1952-07-01;battu
+2025-07-02;Nice;chaud;décadaire;Décadaire (1er-10 juillet);34,2;33,6;1952-07-04;battu
+2025-07-01;Nîmes;chaud;mensuel;Mensuel (juillet);41,3;40,3;2022-07-15;battu
+2025-07-01;Lille;chaud;décadaire;Décadaire (1er-10 juillet);37,0;36,1;1959-07-09;battu
+2025-07-01;Saint-Quentin;chaud;décadaire;Décadaire (1er-10 juillet);37,4;35,9;2015-07-01;battu
+2025-07-01;Romilly-sur-Seine;chaud;décadaire;Décadaire (1er-10 juillet);38,1;38,0;2015-07-01;battu
+2025-07-01;Orléans;chaud;décadaire;Décadaire (1er-10 juillet);38,1;38,0;1952-07-01;battu
+2025-07-01;Langres;chaud;décadaire;Décadaire (1er-10 juillet);36,1;35,9;2015-07-05;battu
+2025-07-01;Dijon;chaud;décadaire;Décadaire (1er-10 juillet);37,9;37,7;2015-07-07;battu
+2025-07-01;Châteauroux;chaud;décadaire;Décadaire (1er-10 juillet);38,9;38,2;1952-07-01;battu
+2025-07-01;Poitiers;chaud;décadaire;Décadaire (1er-10 juillet);37,6;35,8;1952-07-01;battu
+2025-07-01;Gourdon;chaud;décadaire;Décadaire (1er-10 juillet);38,7;38,1;1982-07-08;battu
+2025-07-01;Bordeaux;chaud;décadaire;Décadaire (1er-10 juillet);38,2;38,2;1982-07-08;égalé
+2025-06-30;Rennes;chaud;décadaire;Décadaire (21-fin juin);37,6;36,8;2025-06-21;battu
+2025-06-30;Cognac;chaud;décadaire;Décadaire (21-fin juin);38,9;38,2;1952-06-30;battu
+2025-06-30;Carcassonne;chaud;décadaire;Décadaire (21-fin juin);39,9;39,8;2003-06-21;battu
+2025-06-30;Besançon;chaud;décadaire;Décadaire (21-fin juin);35,8;35,8;2019-06-26;égalé
+2025-06-29;Bastia;chaud;mensuel;Mensuel (juin);36,3;35,7;2019-06-26;battu
+2025-06-25;Orléans;chaud;décadaire;Décadaire (21-fin juin);36,9;36,9;2011-06-27;égalé
+2025-06-22;Langres;chaud;décadaire;Décadaire (21-fin juin);35,2;34,7;2017-06-22;battu
+2025-06-21;Rennes;chaud;décadaire;Décadaire (21-fin juin);36,8;36,3;1976-06-28;battu
+2025-06-16;Bastia;chaud;décadaire;Décadaire (11-20 juin);33,4;33,3;2003-06-20;battu
+2025-06-10;Carcassonne;chaud;décadaire;Décadaire (1er-10 juin);35,4;34,2;2017-06-10;battu
+2025-05-31;Langres;chaud;mensuel;Mensuel (mai);31,8;29,8;2009-05-24;battu
+2025-05-31;Dijon;chaud;décadaire;Décadaire (21-fin mai);31,4;30,4;2009-05-24;battu
+2025-05-31;Clermont-Ferrand;chaud;décadaire;Décadaire (21-fin mai);32,2;32,0;2017-05-28;battu
+2025-05-30;Le Mans;chaud;mensuel;Mensuel (mai);32,6;32,4;2005-05-27;battu
+2025-05-30;Nevers;chaud;mensuel;Mensuel (mai);32,0;31,6;2017-05-28;battu
+2025-05-30;Poitiers;chaud;mensuel;Mensuel (mai);32,9;32,5;1945-05-16;battu
+2025-05-30;Bordeaux;chaud;mensuel;Mensuel (mai);34,8;34,6;2001-05-30;battu
+2025-05-30;Agen;chaud;mensuel;Mensuel (mai);34,7;33,8;1947-05-29;battu
+2025-05-30;Toulouse;chaud;mensuel;Mensuel (mai);34,5;33,4;2001-05-30;battu
+2025-05-30;Mont-de-Marsan;chaud;décadaire;Décadaire (21-fin mai);35,1;35,0;2001-05-29;battu
+2025-05-30;Cognac;chaud;mensuel;Mensuel (mai);34,0;34,0;1947-05-29;égalé
+2025-05-24;Reims;froid;décadaire;Décadaire (21-fin mai);-0,9;-0,3;1955-05-23;battu
+2025-05-01;Abbeville;chaud;décadaire;Décadaire (1er-10 mai);29,1;28,8;1976-05-07;battu
+2025-04-30;Paris;chaud;décadaire;Décadaire (21-fin avril);28,7;28,6;1955-04-29;battu
+2025-04-30;Brest;chaud;décadaire;Décadaire (21-fin avril);26,7;26,7;1984-04-22;égalé
+2025-04-04;Dieppe;chaud;décadaire;Décadaire (1er-10 avril);23,1;23,0;1981-04-10;battu
+2025-01-25;Strasbourg;chaud;mensuel;Mensuel (janvier);17,6;17,5;1991-01-10;battu
+2025-01-25;Besançon;chaud;décadaire;Décadaire (21-fin janvier);17,1;16,0;1948-01-31;battu
