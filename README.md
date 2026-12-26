@@ -1,6 +1,17 @@
 # Records de température en France – 50 stations
 
-## 24 décembre 2026
+<!-- PREVISIONS -->
+## Records possibles d'ici au 29 décembre 2026
+
+**Aucun record en vue dans les 50 stations.**
+
+🟨 À surveiller (un seul modèle) : Bourg-Saint-Maurice samedi 26 (chaud).
+
+Trois modèles comparés, corrigés de leur écart habituel dans chaque station : Météo-France (AROME/ARPEGE), européen (IFS), allemand (ICON-EU). Probable : les trois annoncent un record. Possible : deux sur trois. Prévisions : [Open-Meteo](https://open-meteo.com/) (CC BY 4.0). Calculé le 26 décembre 2026 à 23 h 54 UTC.
+
+<!-- /PREVISIONS -->
+
+## Dernier jour connu : 24 décembre 2026
 
 **Aucun record battu ni égalé ce jour-là.**
 
