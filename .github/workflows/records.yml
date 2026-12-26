@@ -4,6 +4,7 @@ on:
   schedule:
     - cron: "20 8 * * *"    # 3 h 20 a Lima, apres la mise a jour de Meteo-France
     - cron: "20 13 * * *"   # second passage, en cas de retard
+    - cron: "20 20 * * *"   # previsions de l'apres-midi
   workflow_dispatch:
 
 permissions:
@@ -23,6 +24,9 @@ jobs:
       - run: pip install requests numpy matplotlib
       - name: Chercher les records
         run: python records.py
+      - name: Chercher les records possibles dans les previsions
+        if: always()
+        run: python previsions.py
       - name: Enregistrer
         if: always()
         run: |

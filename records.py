@@ -93,7 +93,8 @@ def main():
         return t
 
     md = ["# Records de température en France – 50 stations", "",
-          f"## {date_fr(dernier)[0].upper() + date_fr(dernier)[1:]}", ""]
+          "<!-- PREVISIONS -->", "<!-- /PREVISIONS -->", "",
+          f"## Dernier jour connu : {date_fr(dernier)[0].upper() + date_fr(dernier)[1:]}", ""]
     jour = [r for r in J if r[0] == dernier]
     md += tableau(jour) if jour else ["**Aucun record battu ni égalé ce jour-là.**"]
     if manquantes:
