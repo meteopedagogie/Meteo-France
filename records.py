@@ -4,6 +4,8 @@ import datetime as dt
 import json
 import os
 
+from carte import carte
+
 from commun import adresses, examiner, lire, serie, stations
 
 RECENT, JOURNAL = "donnees/temperatures_depuis_2025.csv", "donnees/journal_records.csv"
@@ -96,6 +98,9 @@ def main():
     md += tableau(jour) if jour else ["**Aucun record battu ni égalé ce jour-là.**"]
     if manquantes:
         md += ["", f"Pas encore de données pour : {', '.join(manquantes)}."]
+    os.makedirs("images", exist_ok=True)
+    carte(dernier, date_fr)
+    md += ["", f"![Carte des records {dernier.year}](images/carte_records_{dernier.year}.png)"]
     avant = [r for r in J if r[0] < dernier][:20]
     md += ["", "## Les 20 records précédents", ""]
     md += tableau(avant, True) if avant else ["Aucun."]
@@ -110,6 +115,7 @@ def main():
            "- Records depuis 1945, ou depuis l'ouverture de la station si elle est plus récente. "
            "Les données récentes peuvent encore être corrigées par Météo-France.",
            "- Reims et Gourdon sont des séries enchaînées de deux postes voisins.",
+           "- Fond de carte : départements, france-geojson (IGN, Insee). Police : Inter (licence OFL).",
            "- Tous les records depuis 2025 : [`donnees/journal_records.csv`](donnees/journal_records.csv).", "",
            "**Source : https://meteo.data.gouv.fr/ (Météo-France)**  ", "**Réalisation : @MeteoPedagogie**", ""]
     open("README.md", "w", encoding="utf-8").write("\n".join(md))

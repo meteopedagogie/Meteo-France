@@ -4,6 +4,8 @@
 
 **Aucun record battu ni égalé ce jour-là.**
 
+![Carte des records 2026](images/carte_records_2026.png)
+
 ## Les 20 records précédents
 
 | Date | Station | Record | Valeur | Ancien record |
@@ -42,6 +44,7 @@
 - Seul le niveau le plus élevé est cité : un record absolu est aussi mensuel et décadaire.
 - Records depuis 1945, ou depuis l'ouverture de la station si elle est plus récente. Les données récentes peuvent encore être corrigées par Météo-France.
 - Reims et Gourdon sont des séries enchaînées de deux postes voisins.
+- Fond de carte : départements, france-geojson (IGN, Insee). Police : Inter (licence OFL).
 - Tous les records depuis 2025 : [`donnees/journal_records.csv`](donnees/journal_records.csv).
 
 **Source : https://meteo.data.gouv.fr/ (Météo-France)**  
