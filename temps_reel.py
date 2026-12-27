@@ -21,7 +21,13 @@ UTC, H1, J1 = dt.timezone.utc, dt.timedelta(hours=1), dt.timedelta(days=1)
 
 def appel(chemin, **p):
     for essai in range(4):
-        r = requests.get(B + chemin, params={**p, "format": "csv"}, timeout=120, headers={"apikey": os.environ["METEOFRANCE_CLE"].strip()})
+        try:
+            r = requests.get(B + chemin, params={**p, "format": "csv"}, timeout=60, headers={"apikey": os.environ["METEOFRANCE_CLE"].strip()})
+        except requests.RequestException as e:
+            r, erreur = None, type(e).__name__
+            time.sleep(20)
+            continue
+        erreur = r.status_code
         if r.status_code in (401, 403):
             raise SystemExit("Clé Météo-France refusée : elle est peut-être expirée")
         if r.ok:
@@ -29,7 +35,7 @@ def appel(chemin, **p):
         if r.status_code < 500 and r.status_code != 429:
             break
         time.sleep(20)
-    print(f"{chemin} {p} : erreur {r.status_code}")
+    print(f"{chemin} {p} : erreur {erreur}")
     return []
 
 
@@ -56,6 +62,8 @@ def telecharger(S, maintenant):
             if t is not None:
                 tn, tx = (None if v is not None and abs(v - t) > 15 else v for v in (tn, tx))
             M[n][heure(l["validity_time"])] = [tn, tx]
+    if not any(M.values()):
+        raise SystemExit("Météo-France ne répond pas : rien n'est publié")
     derniere = max(max(v) for v in M.values() if v)
     q = derniere + dt.timedelta(minutes=6)
     while q < maintenant - dt.timedelta(minutes=5):
