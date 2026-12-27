@@ -116,6 +116,9 @@ def main():
     with open(DIRECT, "w", newline="", encoding="utf-8") as f:
         csv.writer(f).writerows([["station", "date", "tn_provisoire", "tx_provisoire", "heures_tn", "heures_tx"]] + lignes)
     R.sort(key=lambda r: (-r[0].toordinal(), not r[9], r[1], r[2]))
+    with open("donnees/records_direct.csv", "w", newline="", encoding="utf-8") as f:
+        csv.writer(f).writerows([["date", "station", "sens", "niveau", "valeur", "record", "date_record", "battu"]] +
+                                [[d, n, sens, niveau, v, av, ad, "oui" if battu else "non"] for d, _, _, n, sens, niveau, v, av, ad, battu in R])
     print(f"{len(S) - len(muettes)} stations en direct, {len(R)} record(s) provisoire(s), {len(proches)} proche(s), sans mesure : {muettes}, partielles : {partielles}")
     if len(muettes) > len(S) / 2:
         raise SystemExit("Trop de stations sans mesure : rien n'est publié")

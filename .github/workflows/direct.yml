@@ -4,9 +4,15 @@ on:
   schedule:
     - cron: "13,43 * * * *"   # deux fois par heure
   workflow_dispatch:
+    inputs:
+      essai:
+        description: Envoyer une alerte d'essai
+        type: boolean
+        default: false
 
 permissions:
   contents: write
+  issues: write
 
 concurrency: records
 
@@ -24,6 +30,15 @@ jobs:
         run: python temps_reel.py
         env:
           METEOFRANCE_CLE: ${{ secrets.METEOFRANCECLE }}
+      - name: Alerte d'essai
+        if: inputs.essai
+        run: python alertes.py --essai
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - name: Envoyer les alertes
+        run: python alertes.py
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
       - name: Enregistrer
         run: |
           git config user.name "github-actions[bot]"

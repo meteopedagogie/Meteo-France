@@ -137,8 +137,8 @@ def main():
     print(f"{complets} prévisions exploitables sur {len(noms) * 8}, {len(A)} alerte(s)")
     if complets < len(noms) * 8 * .8:
         raise SystemExit("Prévisions trop incomplètes : rien n'est publié")
-    champs = ["calcul", "date", "station", "sens", "niveau", "accord", "modeles", "prevu", "mini", "maxi", "record", "date_record"]
-    L = [{**a, "calcul": f"{maintenant:%Y-%m-%dT%H:%M}Z"} for a in A]
+    champs = ["calcul", "date", "station", "sens", "niveau", "accord", "modeles", "prevu", "mini", "maxi", "record", "date_record", "alerte"]
+    L = [{**a, "calcul": f"{maintenant:%Y-%m-%dT%H:%M}Z", "alerte": "oui" if a["accord"] == 3 else "non"} for a in A]
     for chemin, mode in ((SORTIE, "w"), (HISTO, "a")):
         neuf = mode == "w" or not os.path.exists(chemin)
         with open(chemin, mode, newline="", encoding="utf-8") as f:

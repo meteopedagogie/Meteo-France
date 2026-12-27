@@ -9,6 +9,7 @@ on:
 
 permissions:
   contents: write
+  issues: write
 
 concurrency: records
 
@@ -32,6 +33,11 @@ jobs:
       - name: Chercher les records possibles dans les previsions
         if: always()
         run: python previsions.py
+      - name: Envoyer les alertes
+        if: always()
+        run: python alertes.py
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
       - name: Enregistrer
         if: always()
         run: |
