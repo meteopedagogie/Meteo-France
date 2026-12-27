@@ -23,15 +23,14 @@ import base64,json
 c=k.split(".")[1];c=json.loads(base64.urlsafe_b64decode(c+"="*(-len(c)%4)))
 print("expire",dt.datetime.fromtimestamp(c["exp"],dt.timezone.utc).date() if c.get("exp") else "jamais")
 for a in c.get("subscribedAPIs",[]):print("API:",a.get("name"),"|",a.get("context"),"|",a.get("version"),"|",a.get("subscriptionTier"))
-for h in({"apikey":k},):
-    a=t("DPObs/v1/liste-stations",h);b=t("DPPaquetObs/v1/liste-stations",h)
-    if (a is not None and a.status_code!=401) or (b is not None and b.status_code!=401):break
-H=(now-dt.timedelta(minutes=20)).replace(minute=0,second=0,microsecond=0).strftime("%Y-%m-%dT%H:%M:%SZ")
-t("DPObs/v1/station/horaire",h,id_station="73054001",date=H,format="json")
-t("DPObs/v1/station/infrahoraire-6m",h,id_station="73054001",date=H,format="json")
-r=t("DPPaquetObs/v1/paquet/horaire",h,**{"id-departement":"73","format":"json"})
-t("DPPaquetObs/v1/paquet/stations/horaire",h,date=H,format="csv")
-t("DPPaquetObs/v1/paquet/infrahoraire-6m",h,**{"id-departement":"73","format":"csv"})
-# essai 2
-# 1798331704
-# 1798331752
+h={"apikey":k}
+r=t("DPObs/v2/liste-stations",h)
+t("DPPaquetObs/v2/liste-stations",h)
+for f in("station/horaire","station/infrahoraire-6m"):
+    t("DPObs/v2/"+f,h,id_station="73054001",date=H,format="json")
+for f in("paquet/horaire","paquet/infrahoraire-6m"):
+    t("DPPaquetObs/v2/"+f,h,**{"id-departement":"73","format":"json"})
+    t("DPPaquetObs/v2/"+f,h,**{"id_departement":"73","format":"csv"})
+for f in("paquet/stations/horaire","paquet/stations/infrahoraire-6m"):
+    t("DPPaquetObs/v2/"+f,h,date=H,format="csv")
+# 1798331779
