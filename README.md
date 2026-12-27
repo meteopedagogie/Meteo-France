@@ -1,7 +1,7 @@
 # Records de température en France – 50 stations
 
 <!-- DIRECT -->
-## En direct : 27 décembre 2026, 21 h 12 (heure de Paris)
+## En direct : 27 décembre 2026, 21 h 45 (heure de Paris)
 
 **Aucun record battu ni égalé depuis le 26 décembre 2026.**
 
