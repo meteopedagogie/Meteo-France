@@ -1,0 +1,15 @@
+name: essai
+on:
+  push:
+    branches: [essai]
+permissions:
+  contents: read
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - run: pip -q install requests
+      - run: python essai.py
+        env:
+          METEOFRANCE_CLE: ${{ secrets.METEOFRANCE_CLE }}
