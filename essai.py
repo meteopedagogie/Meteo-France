@@ -9,10 +9,11 @@ def t(u,h,**p):
     except Exception as e:print("==",u,type(e).__name__)
 for h in({"apikey":k},{"Authorization":"Bearer "+k}):
     a=t("DPObs/v1/liste-stations",h);b=t("DPPaquetObs/v1/liste-stations",h)
-    if (a is not None and a.ok) or (b is not None and b.ok):break
+    if (a is not None and a.status_code!=401) or (b is not None and b.status_code!=401):break
 H=(now-dt.timedelta(minutes=20)).replace(minute=0,second=0,microsecond=0).strftime("%Y-%m-%dT%H:%M:%SZ")
 t("DPObs/v1/station/horaire",h,id_station="73054001",date=H,format="json")
 t("DPObs/v1/station/infrahoraire-6m",h,id_station="73054001",date=H,format="json")
 r=t("DPPaquetObs/v1/paquet/horaire",h,**{"id-departement":"73","format":"json"})
 t("DPPaquetObs/v1/paquet/stations/horaire",h,date=H,format="csv")
 t("DPPaquetObs/v1/paquet/infrahoraire-6m",h,**{"id-departement":"73","format":"csv"})
+# essai 2
