@@ -19,6 +19,10 @@ def t(u,h,**p):
         r=requests.get(B+u,headers=h,params=p,timeout=60)
         print("==",u,p,list(h),r.status_code,len(r.content),r.headers.get("content-type"),{a:b for a,b in r.headers.items() if "imit" in a.lower()});print(r.text[:900].replace(k,"***") if k else r.text[:300]);return r
     except Exception as e:print("==",u,type(e).__name__)
+import base64,json
+c=k.split(".")[1];c=json.loads(base64.urlsafe_b64decode(c+"="*(-len(c)%4)))
+print("expire",dt.datetime.fromtimestamp(c["exp"],dt.timezone.utc).date() if c.get("exp") else "jamais")
+for a in c.get("subscribedAPIs",[]):print("API:",a.get("name"),"|",a.get("context"),"|",a.get("version"),"|",a.get("subscriptionTier"))
 for h in({"apikey":k},):
     a=t("DPObs/v1/liste-stations",h);b=t("DPPaquetObs/v1/liste-stations",h)
     if (a is not None and a.status_code!=401) or (b is not None and b.status_code!=401):break
@@ -30,3 +34,4 @@ t("DPPaquetObs/v1/paquet/stations/horaire",h,date=H,format="csv")
 t("DPPaquetObs/v1/paquet/infrahoraire-6m",h,**{"id-departement":"73","format":"csv"})
 # essai 2
 # 1798331704
+# 1798331752
