@@ -58,6 +58,18 @@ def correction(prevu, observe, i):
     return statistics.median(e[-30:]) if len(e) >= 15 else None
 
 
+def avec_direct(X, auj):
+    """Ajoute les jours terminés que seules les mesures en direct connaissent."""
+    if os.path.exists("donnees/direct.csv"):
+        with open("donnees/direct.csv", encoding="utf-8") as f:
+            for l in csv.DictReader(f):
+                d = dt.date.fromisoformat(l["date"])
+                if d < auj and d not in X[l["station"]]:
+                    X[l["station"]][d] = tuple(float(l[c]) if l[c] and int(l[h]) >= 22 else None for c, h in
+                                               (("tn_provisoire", "heures_tn"), ("tx_provisoire", "heures_tx")))
+    return X
+
+
 def analyser(F, X, socle, noms, auj):
     A, complets = [], 0
     for n in noms:
@@ -120,7 +132,7 @@ def main():
     auj = maintenant.date()
     noms = [s["station"] for s in stations()]
     socle = json.load(open("donnees/records_1945-2024.json", encoding="utf-8"))
-    A, complets = analyser(telecharger(), charger(), socle, noms, auj)
+    A, complets = analyser(telecharger(), avec_direct(charger(), auj), socle, noms, auj)
     print(f"{complets} prévisions exploitables sur {len(noms) * 8}, {len(A)} alerte(s)")
     if complets < len(noms) * 8 * .8:
         raise SystemExit("Prévisions trop incomplètes : rien n'est publié")

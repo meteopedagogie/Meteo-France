@@ -9,7 +9,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
-      - run: pip -q install requests
-      - run: python essai.py
+      - run: pip -q install requests numpy matplotlib
+      - run: time python temps_reel.py --controle && python previsions.py && sed -n 1,30p README.md && cat donnees/direct.csv | grep -E "Bourg|Cognac|Embrun|station"
         env:
           METEOFRANCE_CLE: ${{ secrets.METEOFRANCECLE }}

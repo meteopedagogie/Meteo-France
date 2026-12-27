@@ -93,6 +93,7 @@ def main():
         return t
 
     md = ["# Records de température en France – 50 stations", "",
+          "<!-- DIRECT -->", "<!-- /DIRECT -->", "",
           "<!-- PREVISIONS -->", "<!-- /PREVISIONS -->", "",
           f"## Dernier jour connu : {date_fr(dernier)[0].upper() + date_fr(dernier)[1:]}", ""]
     jour = [r for r in J if r[0] == dernier]
