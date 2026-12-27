@@ -17,7 +17,7 @@ now=dt.datetime.now(dt.timezone.utc)
 def t(u,h,**p):
     try:
         r=requests.get(B+u,headers=h,params=p,timeout=60)
-        print("==",u,p,list(h),r.status_code,len(r.content),r.headers.get("content-type"),{a:b for a,b in r.headers.items() if "imit" in a.lower()});print(r.text[:900].replace(k,"***") if k else r.text[:300]);return r
+        print("==",u,p,list(h),r.status_code,len(r.content),r.headers.get("content-type"),{a:b for a,b in r.headers.items() if "imit" in a.lower()});print(r.text[:1200].replace(k,"***") if k else r.text[:300]);return r
     except Exception as e:print("==",u,type(e).__name__)
 import base64,json
 c=k.split(".")[1];c=json.loads(base64.urlsafe_b64decode(c+"="*(-len(c)%4)))
@@ -25,12 +25,26 @@ print("expire",dt.datetime.fromtimestamp(c["exp"],dt.timezone.utc).date() if c.g
 for a in c.get("subscribedAPIs",[]):print("API:",a.get("name"),"|",a.get("context"),"|",a.get("version"),"|",a.get("subscriptionTier"))
 h={"apikey":k}
 r=t("DPObs/v2/liste-stations",h)
-t("DPPaquetObs/v2/liste-stations",h)
+import csv,io,time
+L={l["Id_station"].strip() for l in csv.DictReader(io.StringIO(r.text),delimiter=";")}
+from commun import stations
+ST=[(x["station"],x["poste_suivant"] or x["poste"],x["departement"]) for x in stations()]
+print("STATIONS absentes du temps reel:",[x for x in ST if x[1] not in L])
+H=(now-dt.timedelta(minutes=20)).replace(minute=0,second=0,microsecond=0).strftime("%Y-%m-%dT%H:%M:%SZ")
+print("maintenant",now)
 for f in("station/horaire","station/infrahoraire-6m"):
     t("DPObs/v2/"+f,h,id_station="73054001",date=H,format="json")
 for f in("paquet/horaire","paquet/infrahoraire-6m"):
-    t("DPPaquetObs/v2/"+f,h,**{"id-departement":"73","format":"json"})
-    t("DPPaquetObs/v2/"+f,h,**{"id_departement":"73","format":"csv"})
+    for p in("id-departement","id_departement"):
+        q=requests.get(B+"DPPaquetObs/v2/"+f,headers=h,params={p:"73","format":"csv"},timeout=60)
+        print("==",f,p,q.status_code,len(q.content),q.text[:700])
+        if q.ok:
+            z=[l for l in csv.DictReader(io.StringIO(q.text),delimiter=";") if "73054001" in l.values()]
+            print("BSM lignes",len(z))
+            C=[c for c in (z[0] if z else {}) if c in("t","tx","tn","htx","htn","validity_time","reference_time","insert_time","geo_id_insee","geo_id_wmo")]
+            print(C)
+            for l in (z if f=="paquet/horaire" else z[-6:]):print(";".join(l[c] or "" for c in C))
+            break
 for f in("paquet/stations/horaire","paquet/stations/infrahoraire-6m"):
     t("DPPaquetObs/v2/"+f,h,date=H,format="csv")
-# 1798331779
+# 1798331816
