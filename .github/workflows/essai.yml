@@ -3,11 +3,10 @@ on:
   push:
     branches: [essai]
 permissions:
-  contents: write
+  contents: read
 jobs:
   t:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
-      - run: |
-          pip -q install requests && python hist.py && git config user.name bot && git config user.email bot@x && git add hist.csv.gz && git commit -qm h && git push -q
+      - run: pip -q install requests && python cp.py
