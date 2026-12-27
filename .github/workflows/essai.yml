@@ -8,8 +8,11 @@ jobs:
   t:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v7
-      - run: pip -q install requests
-      - run: python essai.py
-        env:
-          METEOFRANCE_CLE: ${{ secrets.METEOFRANCE_CLE }}
+      - run: |
+          echo "R secret_exact ${{ secrets.METEOFRANCE_CLE != '' }}"
+          echo "R secret_nom_avec_METEO ${{ contains(toJSON(secrets), '"METEO') }}"
+          echo "R secret_nom_avec_CLE ${{ contains(toJSON(secrets), 'CLE":') }}"
+          echo "R secret_nom_avec_KEY ${{ contains(toJSON(secrets), 'KEY":') }}"
+          echo "R un_autre_secret ${{ contains(toJSON(secrets), '",') }}"
+          echo "R variable_exacte ${{ vars.METEOFRANCE_CLE != '' }}"
+          echo "R une_variable ${{ contains(toJSON(vars), '":') }}"
