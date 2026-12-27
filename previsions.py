@@ -31,13 +31,14 @@ def telecharger():
                  models=",".join(MODELES), past_days=38, forecast_days=5, timezone="GMT")
         for essai in range(5):
             try:
-                r = requests.get(API, params=p, timeout=180)
+                r = requests.get(API, params=p, timeout=60)
                 r.raise_for_status()
                 break
-            except requests.RequestException:
+            except requests.RequestException as e:
+                print(f"Open-Meteo, essai {essai + 1} : {type(e).__name__} {getattr(e.response, 'status_code', '')}", flush=True)
                 if essai == 4:
                     raise
-                time.sleep(65)
+                time.sleep(30)
         for s, j in zip(lot, r.json()):
             h = j["hourly"]
             for m in MODELES:
@@ -56,6 +57,18 @@ def correction(prevu, observe, i):
     """Écart médian observé − prévu sur les 30 derniers jours connus."""
     e = [observe[d][i] - v[i] for d, v in sorted(prevu.items()) if v[i] is not None and observe.get(d, (None, None))[i] is not None]
     return statistics.median(e[-30:]) if len(e) >= 15 else None
+
+
+def avec_direct(X, auj):
+    """Ajoute les jours terminés que seules les mesures en direct connaissent."""
+    if os.path.exists("donnees/direct.csv"):
+        with open("donnees/direct.csv", encoding="utf-8") as f:
+            for l in csv.DictReader(f):
+                d = dt.date.fromisoformat(l["date"])
+                if d < auj and d not in X[l["station"]]:
+                    X[l["station"]][d] = tuple(float(l[c]) if l[c] and int(l[h]) >= 22 else None for c, h in
+                                               (("tn_provisoire", "heures_tn"), ("tx_provisoire", "heures_tx")))
+    return X
 
 
 def analyser(F, X, socle, noms, auj):
@@ -120,7 +133,7 @@ def main():
     auj = maintenant.date()
     noms = [s["station"] for s in stations()]
     socle = json.load(open("donnees/records_1945-2024.json", encoding="utf-8"))
-    A, complets = analyser(telecharger(), charger(), socle, noms, auj)
+    A, complets = analyser(telecharger(), avec_direct(charger(), auj), socle, noms, auj)
     print(f"{complets} prévisions exploitables sur {len(noms) * 8}, {len(A)} alerte(s)")
     if complets < len(noms) * 8 * .8:
         raise SystemExit("Prévisions trop incomplètes : rien n'est publié")

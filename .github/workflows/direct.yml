@@ -1,0 +1,32 @@
+name: Temperatures en direct
+
+on:
+  schedule:
+    - cron: "13,43 * * * *"   # deux fois par heure
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: records
+
+jobs:
+  direct:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - run: pip install requests numpy matplotlib
+      - name: Suivre les temperatures en direct
+        run: python temps_reel.py
+        env:
+          METEOFRANCE_CLE: ${{ secrets.METEOFRANCECLE }}
+      - name: Enregistrer
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add donnees images README.md
+          git diff --cached --quiet || (git commit -m "En direct" && git push)

@@ -1,5 +1,8 @@
 # Records de température en France – 50 stations
 
+<!-- DIRECT -->
+<!-- /DIRECT -->
+
 <!-- PREVISIONS -->
 ## Records possibles d'ici au 29 décembre 2026
 

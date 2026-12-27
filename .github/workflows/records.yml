@@ -24,6 +24,11 @@ jobs:
       - run: pip install requests numpy matplotlib
       - name: Chercher les records
         run: python records.py
+      - name: Suivre les temperatures en direct
+        if: always()
+        run: python temps_reel.py
+        env:
+          METEOFRANCE_CLE: ${{ secrets.METEOFRANCECLE }}
       - name: Chercher les records possibles dans les previsions
         if: always()
         run: python previsions.py

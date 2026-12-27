@@ -29,6 +29,13 @@ def periode(niveau, d):
     return "Décadaire (" + ("1er-10", "11-20", "21-fin")[min((d.day - 1) // 10, 2)] + f" {MOIS[d.month - 1]})"
 
 
+def garde(nom):
+    """Rubrique écrite par un autre programme : conservée telle quelle en attendant sa prochaine mise à jour."""
+    a, b = f"<!-- {nom} -->", f"<!-- /{nom} -->"
+    t = open("README.md", encoding="utf-8").read() if os.path.exists("README.md") else ""
+    return t[t.index(a):t.index(b) + len(b)] if a in t and b in t else a + "\n" + b
+
+
 def charger():
     X = {}
     if os.path.exists(RECENT):
@@ -93,7 +100,8 @@ def main():
         return t
 
     md = ["# Records de température en France – 50 stations", "",
-          "<!-- PREVISIONS -->", "<!-- /PREVISIONS -->", "",
+          garde("DIRECT"), "",
+          garde("PREVISIONS"), "",
           f"## Dernier jour connu : {date_fr(dernier)[0].upper() + date_fr(dernier)[1:]}", ""]
     jour = [r for r in J if r[0] == dernier]
     md += tableau(jour) if jour else ["**Aucun record battu ni égalé ce jour-là.**"]
