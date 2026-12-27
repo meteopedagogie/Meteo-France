@@ -3,13 +3,11 @@ on:
   push:
     branches: [essai]
 permissions:
-  contents: read
+  contents: write
 jobs:
   t:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
-      - run: pip -q install requests numpy matplotlib
-      - run: time python temps_reel.py --controle && python previsions.py && sed -n 1,30p README.md && cat donnees/direct.csv | grep -E "Bourg|Cognac|Embrun|station"
-        env:
-          METEOFRANCE_CLE: ${{ secrets.METEOFRANCECLE }}
+      - run: |
+          pip -q install requests && python hist.py && git config user.name bot && git config user.email bot@x && git add hist.csv.gz && git commit -qm h && git push -q
