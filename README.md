@@ -66,4 +66,4 @@ Trois modèles comparés, corrigés de leur écart habituel dans chaque station 
 - Tous les records depuis 2025 : [`donnees/journal_records.csv`](donnees/journal_records.csv).
 
 **Source : https://meteo.data.gouv.fr/ (Météo-France)**  
-**Réalisation : @MeteoPedagogie**
+**Réalisation : @MeteoPedagogie** <img src='logo/logo-meteo-pedagogie.png' alt='Logo Météo Pédagogie' height='28' align='absmiddle'>

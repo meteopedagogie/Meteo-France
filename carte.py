@@ -5,6 +5,7 @@ import matplotlib.pyplot as plt
 from matplotlib import patheffects as pe
 from matplotlib.collections import PolyCollection
 from matplotlib import font_manager as fm
+from signature import signer
 for q in ("Regular","Bold"):fm.fontManager.addfont(f"polices/Inter-{q}.otf")
 plt.rcParams["font.family"]="Inter"
 N="#1a1a1a";G="#666";CO={"absolu":"#6b0013","mensuel":"#d5301f","décadaire":"#f7a35c"}
@@ -57,7 +58,7 @@ def carte(dernier,date_fr):
         a2.scatter([.20],[y],s=330,color=CO[k]);a2.text(.26,y,t,va="center",fontsize=20,color=N)
     fig.add_artist(plt.Line2D([X,.97],[.375,.375],color="#ddd",lw=1.5))
     fig.text(X,.155,("Cercles : nombre de records par station.\nCouleur : niveau le plus élevé atteint. Records depuis 1945." if not froid else "Cercles : records de chaleur (bleu : de froid).\nCouleur : niveau le plus élevé atteint. Records depuis 1945."),fontsize=13,color=G,va="center",linespacing=1.5)
-    for y,t in((.062,"Source : https://meteo.data.gouv.fr/ (Météo-France)"),(.027,"Réalisation : @MeteoPedagogie")):
-        fig.text(.97,y,t,ha="right",fontsize=15,fontweight="bold",color=N)
+    fig.text(.97,.062,"Source : https://meteo.data.gouv.fr/ (Météo-France)",ha="right",fontsize=15,fontweight="bold",color=N)
+    signer(fig,.97,.027,"Réalisation : @MeteoPedagogie",ha="right",fontsize=15,fontweight="bold",color=N)
     fig.savefig(f"images/carte_records_{AN}.png")
     plt.close(fig)

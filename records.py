@@ -126,7 +126,7 @@ def main():
            "- Reims et Gourdon sont des séries enchaînées de deux postes voisins.",
            "- Fond de carte : départements, france-geojson (IGN, Insee). Police : Inter (licence OFL).",
            "- Tous les records depuis 2025 : [`donnees/journal_records.csv`](donnees/journal_records.csv).", "",
-           "**Source : https://meteo.data.gouv.fr/ (Météo-France)**  ", "**Réalisation : @MeteoPedagogie**", ""]
+           "**Source : https://meteo.data.gouv.fr/ (Météo-France)**  ", "**Réalisation : @MeteoPedagogie** <img src='logo/logo-meteo-pedagogie.png' alt='Logo Météo Pédagogie' height='28' align='absmiddle'>", ""]
     open("README.md", "w", encoding="utf-8").write("\n".join(md))
     print(f"Dernier jour {dernier} : {len(jour)} record(s), {len(manquantes)} station(s) manquante(s), {len(J)} au journal")
     if echecs:
