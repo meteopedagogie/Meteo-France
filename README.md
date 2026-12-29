@@ -1,7 +1,7 @@
 # Records de température en France – 50 stations
 
 <!-- DIRECT -->
-## En direct : 29 décembre 2026, 21 h 49 (heure de Paris)
+## En direct : 29 décembre 2026, 22 h 02 (heure de Paris)
 
 **Aucun record battu ni égalé depuis le 28 décembre 2026.**
 
@@ -14,7 +14,7 @@ Mesures provisoires de Météo-France, avant contrôle. Le maximum d'un jour peu
 
 **Aucun record en vue dans les 50 stations.**
 
-Trois modèles comparés, corrigés de leur écart habituel dans chaque station : Météo-France (AROME/ARPEGE), européen (IFS), allemand (ICON-EU). Probable : les trois annoncent un record. Possible : deux sur trois. Tendance, à 4 et 5 jours : les modèles européen (IFS), allemand (ICON), américain (GFS) dépassent tous le record d'au moins 1 °C. Prévisions : [Open-Meteo](https://open-meteo.com/) (CC BY 4.0). Calculé le 29 décembre 2026 à 14 h 12 UTC.
+Trois modèles comparés, corrigés de leur écart habituel dans chaque station : Météo-France (AROME/ARPEGE), européen (IFS), allemand (ICON-EU). Probable : les trois annoncent un record. Possible : deux sur trois. Tendance, à 4 et 5 jours : les modèles européen (IFS), allemand (ICON), américain (GFS) dépassent tous le record d'au moins 1 °C. Prévisions : [Open-Meteo](https://open-meteo.com/) (CC BY 4.0). Calculé le 29 décembre 2026 à 21 h 03 UTC.
 
 <!-- /PREVISIONS -->
 
