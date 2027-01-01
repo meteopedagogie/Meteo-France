@@ -1,7 +1,7 @@
 # Records de température en France – 50 stations
 
 <!-- DIRECT -->
-## En direct : 1er janvier 2027, 12 h 47 (heure de Paris)
+## En direct : 1er janvier 2027, 13 h 56 (heure de Paris)
 
 **Aucun record battu ni égalé depuis le 31 décembre 2026.**
 
